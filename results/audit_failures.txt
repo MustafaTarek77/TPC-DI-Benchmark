@@ -1,0 +1,33 @@
+== SF 10
+DimCustomer age range alerts             batch=2  Mismatch
+
+257 checks OK, 1 not OK (of 258 selected)
+== SF 20
+FactWatches active watches               batch=1  Mismatch
+FactWatches active watches               batch=2  Mismatch
+FactWatches active watches               batch=3  Mismatch
+FactWatches row count                    batch=1  Mismatch
+
+254 checks OK, 4 not OK (of 258 selected)
+== SF 50
+DimCustomer age range alerts             batch=2  Mismatch
+DimCustomer age range alerts             batch=3  Mismatch
+DimCustomer row count                    batch=1  Too few rows
+FactWatches active watches               batch=1  Mismatch
+FactWatches active watches               batch=2  Mismatch
+FactWatches active watches               batch=3  Mismatch
+FactWatches row count                    batch=1  Mismatch
+
+251 checks OK, 7 not OK (of 258 selected)
+== SF 100
+DimCustomer age range alerts             batch=2  Mismatch
+DimCustomer age range alerts             batch=3  Mismatch
+DimCustomer row count                    batch=1  Too few rows
+FactWatches active watches               batch=1  Mismatch
+FactWatches active watches               batch=2  Mismatch
+FactWatches active watches               batch=3  Mismatch
+FactWatches row count                    batch=1  Mismatch
+FactWatches row count                    batch=2  Mismatch
+FactWatches row count                    batch=3  Mismatch
+
+249 checks OK, 9 not OK (of 258 selected)

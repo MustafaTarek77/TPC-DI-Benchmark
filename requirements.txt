@@ -1,0 +1,15 @@
+# Core database
+duckdb==2.0.1
+
+# Data processing
+pandas>=2.2,<3.0
+numpy>=1.26,<3.0
+pyarrow>=18.0
+
+# Data analysis and visualization
+matplotlib>=3.9
+seaborn>=0.13
+
+# Configuration and utilities
+python-dateutil>=2.9
+tqdm>=4.66

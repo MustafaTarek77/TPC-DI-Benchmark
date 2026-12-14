@@ -1,0 +1,157 @@
+sf,batch,phase,seconds
+10,0,Validation,0.021
+10,1,CustomerMgmt.xml parse,2.129
+10,1,DimAccount,0.143
+10,1,DimBroker,0.075
+10,1,DimCompany,0.083
+10,1,DimCustomer,0.433
+10,1,DimSecurity,0.069
+10,1,DimTrade,4.906
+10,1,FINWIRE read,0.172
+10,1,FactCashBalances,0.386
+10,1,FactHoldings,0.338
+10,1,FactMarketHistory,8.699
+10,1,FactWatches,1.231
+10,1,Financial,0.696
+10,1,Prospect,0.222
+10,1,Validation,0.072
+10,1,reference tables,0.233
+10,2,DimAccount,0.026
+10,2,DimCustomer,0.401
+10,2,DimTrade,0.177
+10,2,FactCashBalances,0.049
+10,2,FactHoldings,0.015
+10,2,FactMarketHistory,2.654
+10,2,FactWatches,0.239
+10,2,Prospect,0.419
+10,2,Prospect IsCustomer,0.052
+10,2,Validation,0.071
+10,2,Visibility,0.066
+10,3,DimAccount,0.027
+10,3,DimCustomer,0.286
+10,3,DimTrade,0.169
+10,3,FactCashBalances,0.05
+10,3,FactHoldings,0.015
+10,3,FactMarketHistory,2.42
+10,3,FactWatches,0.224
+10,3,Prospect,0.436
+10,3,Prospect IsCustomer,0.051
+10,3,Validation,0.073
+10,3,Visibility,0.01
+20,0,Validation,0.021
+20,1,CustomerMgmt.xml parse,4.618
+20,1,DimAccount,0.282
+20,1,DimBroker,0.106
+20,1,DimCompany,0.124
+20,1,DimCustomer,0.959
+20,1,DimSecurity,0.121
+20,1,DimTrade,11.449
+20,1,FINWIRE read,0.376
+20,1,FactCashBalances,1.35
+20,1,FactHoldings,0.787
+20,1,FactMarketHistory,22.291
+20,1,FactWatches,3.247
+20,1,Financial,1.617
+20,1,Prospect,0.647
+20,1,Validation,0.141
+20,1,reference tables,0.236
+20,2,DimAccount,0.032
+20,2,DimCustomer,0.176
+20,2,DimTrade,0.338
+20,2,FactCashBalances,0.099
+20,2,FactHoldings,0.024
+20,2,FactMarketHistory,5.462
+20,2,FactWatches,0.187
+20,2,Prospect,1.236
+20,2,Prospect IsCustomer,0.093
+20,2,Validation,0.135
+20,2,Visibility,0.122
+20,3,DimAccount,0.032
+20,3,DimCustomer,0.176
+20,3,DimTrade,0.3
+20,3,FactCashBalances,0.094
+20,3,FactHoldings,0.022
+20,3,FactMarketHistory,4.909
+20,3,FactWatches,0.234
+20,3,Prospect,1.049
+20,3,Prospect IsCustomer,0.094
+20,3,Validation,0.132
+20,3,Visibility,0.01
+50,0,Validation,0.021
+50,1,CustomerMgmt.xml parse,10.5
+50,1,DimAccount,0.581
+50,1,DimBroker,0.169
+50,1,DimCompany,0.275
+50,1,DimCustomer,1.861
+50,1,DimSecurity,0.245
+50,1,DimTrade,23.308
+50,1,FINWIRE read,0.788
+50,1,FactCashBalances,2.144
+50,1,FactHoldings,1.708
+50,1,FactMarketHistory,52.903
+50,1,FactWatches,15.623
+50,1,Financial,3.712
+50,1,Prospect,0.778
+50,1,Validation,0.474
+50,1,reference tables,0.248
+50,2,DimAccount,0.044
+50,2,DimCustomer,0.292
+50,2,DimTrade,1.295
+50,2,FactCashBalances,0.078
+50,2,FactHoldings,0.065
+50,2,FactMarketHistory,12.841
+50,2,FactWatches,2.045
+50,2,Prospect,1.719
+50,2,Prospect IsCustomer,0.152
+50,2,Validation,0.345
+50,2,Visibility,0.27
+50,3,DimAccount,0.038
+50,3,DimCustomer,0.303
+50,3,DimTrade,1.256
+50,3,FactCashBalances,0.071
+50,3,FactHoldings,0.03
+50,3,FactMarketHistory,11.792
+50,3,FactWatches,2.054
+50,3,Prospect,1.294
+50,3,Prospect IsCustomer,0.129
+50,3,Validation,0.269
+50,3,Visibility,0.012
+100,0,Validation,0.022
+100,1,CustomerMgmt.xml parse,21.096
+100,1,DimAccount,1.061
+100,1,DimBroker,0.389
+100,1,DimCompany,0.513
+100,1,DimCustomer,2.641
+100,1,DimSecurity,0.64
+100,1,DimTrade,53.851
+100,1,FINWIRE read,1.364
+100,1,FactCashBalances,4.231
+100,1,FactHoldings,3.66
+100,1,FactMarketHistory,95.831
+100,1,FactWatches,29.884
+100,1,Financial,7.41
+100,1,Prospect,1.657
+100,1,Validation,1.022
+100,1,reference tables,0.256
+100,2,DimAccount,0.061
+100,2,DimCustomer,0.429
+100,2,DimTrade,1.574
+100,2,FactCashBalances,0.119
+100,2,FactHoldings,0.064
+100,2,FactMarketHistory,24.891
+100,2,FactWatches,1.74
+100,2,Prospect,2.279
+100,2,Prospect IsCustomer,0.249
+100,2,Validation,0.569
+100,2,Visibility,0.545
+100,3,DimAccount,0.058
+100,3,DimCustomer,0.372
+100,3,DimTrade,1.332
+100,3,FactCashBalances,0.107
+100,3,FactHoldings,0.048
+100,3,FactMarketHistory,24.187
+100,3,FactWatches,2.547
+100,3,Prospect,2.149
+100,3,Prospect IsCustomer,0.27
+100,3,Validation,0.565
+100,3,Visibility,0.013

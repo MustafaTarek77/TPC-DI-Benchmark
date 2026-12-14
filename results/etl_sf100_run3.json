@@ -1,0 +1,207 @@
+{
+  "phases": [
+    {
+      "batch": 0,
+      "phase": "Validation",
+      "seconds": 0.022559263015864417
+    },
+    {
+      "batch": 1,
+      "phase": "reference tables",
+      "seconds": 0.25571601898991503
+    },
+    {
+      "batch": 1,
+      "phase": "DimBroker",
+      "seconds": 0.365761452994775
+    },
+    {
+      "batch": 1,
+      "phase": "FINWIRE read",
+      "seconds": 1.2702766160073224
+    },
+    {
+      "batch": 1,
+      "phase": "DimCompany",
+      "seconds": 0.5409287640068214
+    },
+    {
+      "batch": 1,
+      "phase": "DimSecurity",
+      "seconds": 0.6319020469964016
+    },
+    {
+      "batch": 1,
+      "phase": "Financial",
+      "seconds": 7.191892531991471
+    },
+    {
+      "batch": 1,
+      "phase": "CustomerMgmt.xml parse",
+      "seconds": 21.095522971008904
+    },
+    {
+      "batch": 1,
+      "phase": "DimCustomer",
+      "seconds": 2.4915494810265955
+    },
+    {
+      "batch": 1,
+      "phase": "DimAccount",
+      "seconds": 1.068085020990111
+    },
+    {
+      "batch": 1,
+      "phase": "Prospect",
+      "seconds": 1.3389800360018853
+    },
+    {
+      "batch": 1,
+      "phase": "DimTrade",
+      "seconds": 55.32713028599392
+    },
+    {
+      "batch": 1,
+      "phase": "FactCashBalances",
+      "seconds": 4.230990134994499
+    },
+    {
+      "batch": 1,
+      "phase": "FactHoldings",
+      "seconds": 3.5595028690004256
+    },
+    {
+      "batch": 1,
+      "phase": "FactMarketHistory",
+      "seconds": 94.22556989800069
+    },
+    {
+      "batch": 1,
+      "phase": "FactWatches",
+      "seconds": 22.432032659999095
+    },
+    {
+      "batch": 1,
+      "phase": "Validation",
+      "seconds": 0.9640768450044561
+    },
+    {
+      "batch": 2,
+      "phase": "Prospect",
+      "seconds": 2.5252150549786165
+    },
+    {
+      "batch": 2,
+      "phase": "DimCustomer",
+      "seconds": 0.43332479798118584
+    },
+    {
+      "batch": 2,
+      "phase": "DimAccount",
+      "seconds": 0.05983018901315518
+    },
+    {
+      "batch": 2,
+      "phase": "DimTrade",
+      "seconds": 1.5743276589782909
+    },
+    {
+      "batch": 2,
+      "phase": "FactCashBalances",
+      "seconds": 0.11013354099122807
+    },
+    {
+      "batch": 2,
+      "phase": "FactHoldings",
+      "seconds": 0.07861775800120085
+    },
+    {
+      "batch": 2,
+      "phase": "FactMarketHistory",
+      "seconds": 24.768299029994523
+    },
+    {
+      "batch": 2,
+      "phase": "FactWatches",
+      "seconds": 1.803100524994079
+    },
+    {
+      "batch": 2,
+      "phase": "Prospect IsCustomer",
+      "seconds": 0.24925111900665797
+    },
+    {
+      "batch": 2,
+      "phase": "Visibility",
+      "seconds": 0.5451244529976975
+    },
+    {
+      "batch": 2,
+      "phase": "Validation",
+      "seconds": 0.6183705209987238
+    },
+    {
+      "batch": 3,
+      "phase": "Prospect",
+      "seconds": 2.332736090000253
+    },
+    {
+      "batch": 3,
+      "phase": "DimCustomer",
+      "seconds": 0.4709123909997288
+    },
+    {
+      "batch": 3,
+      "phase": "DimAccount",
+      "seconds": 0.07076327098184265
+    },
+    {
+      "batch": 3,
+      "phase": "DimTrade",
+      "seconds": 1.3315048009972088
+    },
+    {
+      "batch": 3,
+      "phase": "FactCashBalances",
+      "seconds": 0.10036208300152794
+    },
+    {
+      "batch": 3,
+      "phase": "FactHoldings",
+      "seconds": 0.04771001698100008
+    },
+    {
+      "batch": 3,
+      "phase": "FactMarketHistory",
+      "seconds": 24.186885793984402
+    },
+    {
+      "batch": 3,
+      "phase": "FactWatches",
+      "seconds": 2.628988862008555
+    },
+    {
+      "batch": 3,
+      "phase": "Prospect IsCustomer",
+      "seconds": 0.26002731500193477
+    },
+    {
+      "batch": 3,
+      "phase": "Visibility",
+      "seconds": 0.012249881023308262
+    },
+    {
+      "batch": 3,
+      "phase": "Validation",
+      "seconds": 0.5652375390054658
+    }
+  ],
+  "batch_totals": {
+    "0": 0.022559263015864417,
+    "1": 216.98991763300728,
+    "2": 32.76559464793536,
+    "3": 32.00737804398523
+  },
+  "etl_seconds": 281.78544958794373,
+  "wall_seconds": 297.48163181802374
+}

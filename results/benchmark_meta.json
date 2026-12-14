@@ -1,0 +1,11 @@
+{
+  "duckdb": "2.0.1",
+  "python": "3.12.3",
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "java": [
+    "openjdk version \"21.0.13.1\" 2026-11-17"
+  ],
+  "threads": 4,
+  "memory_limit": "8GB",
+  "runs": 3
+}

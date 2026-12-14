@@ -1,0 +1,27 @@
+nohup: ignoring input
+
+##### SF 10 #####
+data ready (0.94 GB, generation 0s); rows: {1: 15980433, 2: 67451, 3: 67381}
+run 1: ETL 27.3s (elapsed 22.2/4.3/4.1s)  TH=718,475 rows/s  RPS(actual)=106,300  audit 257 OK / 1 not OK  peak RSS 1.8 GB
+run 2: ETL 29.1s (elapsed 24.1/4.7/4.0s)  TH=663,203 rows/s  RPS(actual)=97,632  audit  OK /  not OK  peak RSS 1.8 GB
+run 3: ETL 27.8s (elapsed 22.1/4.9/4.3s)  TH=722,659 rows/s  RPS(actual)=100,231  audit  OK /  not OK  peak RSS 1.7 GB
+
+##### SF 20 #####
+data ready (1.91 GB, generation 0s); rows: {1: 32314854, 2: 135595, 3: 135594}
+run 1: ETL 63.3s (elapsed 51.8/8.4/7.8s)  TH=623,422 rows/s  RPS(actual)=100,254  audit 254 OK / 4 not OK  peak RSS 3.4 GB
+run 2: ETL 65.9s (elapsed 54.7/8.7/7.4s)  TH=591,225 rows/s  RPS(actual)=96,251  audit  OK /  not OK  peak RSS 3.3 GB
+run 3: ETL 60.5s (elapsed 49.5/8.0/7.4s)  TH=653,118 rows/s  RPS(actual)=105,055  audit  OK /  not OK  peak RSS 3.3 GB
+
+##### SF 50 #####
+data ready (4.80 GB, generation 0s); rows: {1: 80704451, 2: 339139, 3: 339137}
+run 1: ETL 158.4s (elapsed 125.3/21.7/20.0s)  TH=643,872 rows/s  RPS(actual)=100,296  audit 251 OK / 7 not OK  peak RSS 7.5 GB
+run 2: ETL 144.2s (elapsed 116.4/19.3/17.5s)  TH=693,058 rows/s  RPS(actual)=110,383  audit  OK /  not OK  peak RSS 7.5 GB
+run 3: ETL 151.4s (elapsed 124.6/19.5/17.7s)  TH=647,925 rows/s  RPS(actual)=106,255  audit  OK /  not OK  peak RSS 7.5 GB
+
+##### SF 100 #####
+data ready (9.60 GB, generation 0s); rows: {1: 160873381, 2: 677582, 3: 677508}
+run 1: ETL 297.0s (elapsed 246.5/33.3/31.1s)  TH=652,617 rows/s  RPS(actual)=115,171  audit 249 OK / 9 not OK  peak RSS 7.9 GB
+run 2: ETL 289.5s (elapsed 240.4/32.0/34.7s)  TH=669,116 rows/s  RPS(actual)=114,373  audit  OK /  not OK  peak RSS 7.8 GB
+run 3: ETL 281.8s (elapsed 230.3/33.4/32.5s)  TH=698,480 rows/s  RPS(actual)=119,010  audit  OK /  not OK  peak RSS 7.9 GB
+
+results appended to /home/smart/tpcdi-project/results/benchmark.csv
